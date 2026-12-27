@@ -16,7 +16,8 @@ Windows will probably show a warning the first time because the app is new and i
 
 ## Good to know
 
-* It never goes online and it doesn't read what is inside your files.
+* It only goes online to check for updates, about once a day. It doesn't read what is inside your files and it never sends anything about them.
+* When there is a new version you can install it from the menu with one click. Right-click the map to find it.
 * Your files stay where they are unless you press a button to move them.
 * When you quit, your old background comes back. If it was a slideshow or Windows Spotlight you'll have to pick it again in Settings.
 
