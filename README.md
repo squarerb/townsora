@@ -1,6 +1,6 @@
 # Townsora
 
-![Flying over a desktop in Townsora](townsora.jpg)
+![A Windows desktop as a 3D town map in Townsora](townsora.jpg)
 
 Townsora turns your Windows desktop into a little 3D town map. Every file on it gets its own town. New files start out as a camp, and the ones you forget about slowly fall into ruin.
 
