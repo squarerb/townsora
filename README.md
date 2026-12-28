@@ -1,5 +1,7 @@
 # Townsora
 
+**This is the download and help page for Townsora.** The app's code isn't here, only the finished app and its updates. To see what it does, visit [the website](https://townsora.squaresthetics.workers.dev).
+
 ![A Windows desktop as a 3D town map in Townsora](townsora.jpg)
 
 Townsora turns your Windows desktop into a little 3D town map. Every file on it gets its own town. New files start out as a camp, and the ones you forget about slowly fall into ruin.
@@ -21,6 +23,6 @@ Windows will probably show a warning the first time because the app is new and i
 * Your files stay where they are unless you press a button to move them.
 * When you quit, your old background comes back. If it was a slideshow or Windows Spotlight you'll have to pick it again in Settings.
 
-This page only has the finished app, not the source code. If something breaks or looks odd, please open an issue and tell me what happened.
+If something breaks or looks odd, please open an issue and tell me what happened.
 
 You can see it in action on [the website](https://townsora.squaresthetics.workers.dev).
