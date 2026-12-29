@@ -12,11 +12,13 @@ You can turn the map around, step inside your folders, or drop down and fly over
 
 ## Getting it
 
-Download [Townsora.exe](https://github.com/squarerb/townsora/releases/latest/download/Townsora.exe) and open it. There is nothing to install and it is free.
+The easiest way is to [get it from the Microsoft Store](https://apps.microsoft.com/detail/9N5PZW10XQT6). It is free.
+
+You can also download [Townsora.exe](https://github.com/squarerb/townsora/releases/latest/download/Townsora.exe) and open it. There is nothing to install.
 
 It needs Windows 10 (version 1809) or newer. I haven't tried it on Snapdragon PCs yet.
 
-Windows will probably show a warning the first time because the app is new and isn't signed yet. Click More info and then Run anyway.
+If you download it directly, Windows will probably show a warning the first time because that file is new and isn't signed yet. Click More info and then Run anyway. The Store version doesn't have this.
 
 ## Good to know
 
@@ -28,3 +30,5 @@ Windows will probably show a warning the first time because the app is new and i
 If something breaks or looks odd, please open an issue and tell me what happened.
 
 You can see it in action on [the website](https://townsora.squaresthetics.workers.dev).
+
+If you like your town, a star helps other people find it.
