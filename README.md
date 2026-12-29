@@ -1,5 +1,7 @@
 # Townsora
 
+[![Number of downloads](https://img.shields.io/github/downloads/squarerb/townsora/Townsora.exe?displayAssetName=false&label=downloads&color=2f7d5b)](https://github.com/squarerb/townsora/releases)
+
 **This is the download and help page for Townsora.** The app's code isn't here, only the finished app and its updates. To see what it does, visit [the website](https://townsora.squaresthetics.workers.dev).
 
 ![A Windows desktop as a 3D town map in Townsora](townsora.jpg)
