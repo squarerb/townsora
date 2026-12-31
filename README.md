@@ -2,7 +2,7 @@
 
 [![Number of downloads](https://img.shields.io/github/downloads/squarerb/townsora/Townsora.exe?displayAssetName=false&label=downloads&color=2f7d5b)](https://github.com/squarerb/townsora/releases)
 
-**This is the download and help page for Townsora.** The app's code isn't here, only the finished app and its updates. To see what it does, visit [the website](https://townsora.squaresthetics.workers.dev).
+**This is the download and help page for Townsora.** The app's code isn't here, only the finished app and its updates. To see what it does, visit [the website](https://townsora.com).
 
 ![A Windows desktop as a 3D town map in Townsora](townsora.jpg)
 
@@ -29,6 +29,6 @@ If you download it directly, Windows will probably show a warning the first time
 
 If something breaks or looks odd, please open an issue and tell me what happened.
 
-You can see it in action on [the website](https://townsora.squaresthetics.workers.dev).
+You can see it in action on [the website](https://townsora.com).
 
 If you like your town, a star helps other people find it.
